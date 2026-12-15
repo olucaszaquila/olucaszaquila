@@ -15,9 +15,8 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🔭 Construindo um **sistema de vendas para bares e restaurantes** em TypeScript: API em NestJS, painel web em React, app em React Native e pedidos em tempo real com Socket.IO
 - 💼 6+ anos desenvolvendo, mantendo e evoluindo sistemas web em produção, de portais de notícias de alto tráfego a portais corporativos internos
-- 🤖 Experiência com IA generativa na modernização de código (PHP → Java, AngularJS → Angular)
+- 🤖 Experiência com IA generativa na modernização de código
 - 🎯 Aberto a vagas full stack em times distribuídos, com foco em APIs REST, integração de sistemas e modernização de legados
 - 💬 Contato pelo [LinkedIn](https://www.linkedin.com/in/lucaszaquila/)
 
